@@ -9,16 +9,15 @@ Schwerpunkte: Elektronik (Leiterplattenentwurf) und SPS-Programmierung.
 - **C++ (Arduino, ESP32):** Firmware mit Zustandslogik, SPI-Peripherie und PWM
 - **Structured Text (IEC 61131-3):** Zustandsautomaten, Timer, Verriegelungen, entwickelt mit dem OpenPLC Editor
 - **Python:** Grundlagen, kleine Werkzeuge für wiederkehrende Aufgaben
-- **Git und GitHub:** Versionierung meiner Projekte
 
 ### Projekte
 
 | Projekt | Inhalt |
 |---|---|
-| [ampelsteuerung](https://github.com/kevin-wiesner/ampelsteuerung) | Kreuzungsampel als Zustandsautomat mit acht Phasen und Sicherheitsverriegelung |
-| [fussgaenger-ampel](https://github.com/kevin-wiesner/fussgaenger-ampel) | Bedarfsampel mit Anforderungstaster, ereignisgesteuert, nach Vorgabe selbst umgesetzt |
-| [sps-grundschaltungen](https://github.com/kevin-wiesner/sps-grundschaltungen) | Selbsthaltung mit Ausschaltvorrang und Treppenlicht mit Einschaltverzögerung (`TON`) |
-| [snake-esp32](https://github.com/kevin-wiesner/snake-esp32) | Handheld-Spiel mit ESP32: Schaltplan und Platinenlayout in EAGLE, Firmware in C++, mit Liste der bekannten Fehler |
+| [ampelsteuerung](https://github.com/kevin-wiesner/ampelsteuerung) | Kreuzungsampel mit acht Phasen, Fussgängerampeln, Nachtbetrieb und Verriegelung |
+| [fussgaenger-ampel](https://github.com/kevin-wiesner/fussgaenger-ampel) | Bedarfsampel mit gespeicherter Anforderung und Mindestgrünzeit |
+| [sps-grundschaltungen](https://github.com/kevin-wiesner/sps-grundschaltungen) | Selbsthaltung mit Ausschaltvorrang und Treppenlicht mit Nachtriggern (`TON`, `R_TRIG`) |
+| [snake-esp32](https://github.com/kevin-wiesner/snake-esp32) | Snake auf dem ESP32 mit Touch, Ton, Menü und Highscore, läuft auf dem Fertigboard ESP32-2432S028R; Schaltplan und Layout in EAGLE |
 
 Die SPS-Projekte enthalten Signallisten und Testpläne, die beiden Ampeln zusätzlich Zustandsdiagramme.
 
